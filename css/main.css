@@ -49,7 +49,7 @@ p a {
 }
 
 em {
-  color: #808080;
+  color: #757575;
 }
 /* @media (prefers-color-scheme: dark) {
     p a {
@@ -126,6 +126,43 @@ blockquote {
 blockquote p:first-child {
   margin-top: 0;
 }
+
+.alert {
+  margin: 1rem 0;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  position: relative;
+}
+
+.alert-heading {
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 20px;
+  border-radius: 4px 4px 0 0;
+  position: relative;
+  z-index: 1;
+  color: #232323;
+}
+
+blockquote.alert {
+  font-style: normal;
+  color: #545454;
+}
+
+.alert-note {
+  border-inline-start: 4px solid #a8cbff;
+  background-color: #f5f9ff;
+}
+
+.alert-position {
+  border-inline-start: 4px solid #e52772;
+  background-color: #fff7fa;
+}
+
+
 /* @media (prefers-color-scheme: dark) {
     blockquote {
       border-left: 5px solid #444;
